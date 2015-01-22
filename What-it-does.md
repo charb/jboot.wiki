@@ -1,6 +1,6 @@
 **You use Maven with rich dependencies and you need to run the compiled main**
 
-While building your software, you have the ability to use different Maven projects with dependencies on internal or external maven projects. But you have to run the created main, you have less means.
+While building your software, you have the ability to use different Maven projects with dependencies on internal or external maven projects. But when you have to run the created main, you have less means.
 
 A way is to use Maven in production, or to use JBOOT.
 
