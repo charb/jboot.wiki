@@ -11,5 +11,6 @@
 
 * [[How it works]]
 * [[Configuration]]
+* [[What can it start]]
 * [[Repository server]]
 * [[Repository Proxy server]]
