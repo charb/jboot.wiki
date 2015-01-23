@@ -1,10 +1,10 @@
 ## **How to run JBOOT**
 
-JBOOT is run using the following command line:
+JBOOT is run using the following command line
 
 
-'''
-D:\github\charb\jboot>d:\java\jdk1.7.0_51-x64\bin\java -cp loader\target\loader-1.0.jar jboot.loader.bootstrapper.Boot
+```
+java -cp loader-1.0.jar jboot.loader.bootstrapper.Boot
 Boot command line syntax: Boot [arguments]
         -configfile:<uri>
                 Specifies the location of the boot configuration file.
@@ -19,7 +19,7 @@ Boot command line syntax: Boot [arguments]
 
         -upgradepolicy:[always|never|tryandcontinue]
                 Specifies the policy to use for upgrading artifacts in the local repository.
-                Default value: 'always' when at least one remote repository and exactly one local repository are specified, otherwise 'never'
+                Default value: always when at least one remote repository and exactly one local repository are specified, otherwise never
 
         -remoterepo:<id>:<name>:<host>:<port>:<version>
                 Specifies a remote repository. This argument can be repeated to specify multiple remote repositories.
@@ -71,7 +71,8 @@ No excludes specified.
 No default arguments specified.
 
 No bootable targets definition files specified.
-'''
+
+```
 
 ## **How to configure it**
 
