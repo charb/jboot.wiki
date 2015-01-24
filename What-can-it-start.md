@@ -135,7 +135,7 @@ With the following config.xml file:
 	<dependencies>
 		<dependency>
 			<groupId>charb.jboot</groupId>
-			<artifactId>loader</artifactId>
+			<artifactId>repository</artifactId>
 		</dependency>
 	</dependencies>
 </boot>
