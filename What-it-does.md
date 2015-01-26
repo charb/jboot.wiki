@@ -10,4 +10,4 @@ JBOOT allows you to centralize all your Maven repository in one remote server.
 
 **You want proxy servers of the main repository**
 
-JBOOT also allow you to have duplicate servers containing the same Maven artifacts than the main one. They are automatically updated with the main. The update is done on demand.
+JBOOT also allows you to have duplicate servers containing the same Maven artifacts than the main one. They are automatically updated with the main. The update is done on demand.
