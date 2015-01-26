@@ -174,4 +174,4 @@ Arguments that will be passed to the bootable.
 
 * **Target**
 
-JBOOT defines a simple mechanism like the Maven plugins to introspect and list all possible executable artifacts that it can launch in all their dependencies. These executable or bootable have an unique id and the target is the id of the bootable that you would like to run.
+JBOOT defines a simple mechanism like the Maven plugins to introspect and list all possible executable artifacts that it can launch in all their dependencies. These executable or bootable have an unique name and the target is the name of the bootable that you would like to run.
