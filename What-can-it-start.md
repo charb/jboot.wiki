@@ -109,7 +109,7 @@ Here is a targets file defining a Script bootable.
 </bootables>
 ```
 
-Most of the configuration is like the Java type. The only difference is that there are not classname but 2 configuration instead.
+Most of the configuration is like the Java type. The only difference is that there are not classname but 2 configurations instead.
 
 * **Type**
 
